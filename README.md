@@ -366,6 +366,7 @@ Contribute to my repository with your product, help me grow the WCAD community! 
 - [Crimson Hexagon](https://www.crimsonhexagon.com/) - AI-based social media sentiment analysis platform.
 - [MarketMuse](https://www.marketmuse.com/) - SEO content optimization platform using AI.
 - [Chatfuel](https://www.chatfuel.com/) - AI-driven chatbot for automating customer engagement on Messenger.
+- [Sprites](https://www.sprites.ai) - AI ads agent that makes your image and video ads and runs them on Meta, Google, LinkedIn, TikTok and Reddit.
 
 ## AI Phone Call
 
